@@ -1,0 +1,123 @@
+/* A pre-set font from google APIs  */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth; 
+}
+
+
+header {
+    background-color: #0201467b;
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 200px ;
+}
+.navigation a{
+ text-decoration:none ;
+ color: #3a6cf4;
+ font-weight: 300;
+ padding-left: 10px;
+}
+.navigation a:hover{
+font-weight: 800;
+color: #2044a4;
+}
+.logo{
+    text-decoration: none;
+    color: #3a6cf4;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1.8em;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body {
+   background: lightblue url("images/background.png") no-repeat fixed center;
+}
+section{
+    padding: 100px 200px;
+}
+section h2{
+    color: white;
+}
+section h3{
+    color: white;
+}
+h6{
+    font-size: large;
+    font-family: sans-serif;
+    font-weight: 750;
+    -webkit-text-stroke-width: 0.5px;
+    -webkit-text-stroke-color:white;
+}
+.card-text{
+    font-weight: bold;
+color: #7daed6;
+-webkit-text-stroke-width: 1.2px;
+-webkit-text-stroke-color: black;
+}
+.col-3{
+    padding-left: 50px;
+}
+.col-4{
+    padding-left: 150px;
+}
+.col-5{
+    padding-left: 150px;
+}
+
+.section{
+    alignment-baseline: central;
+}
+
+
+
+   
+.row{
+   align-items: center;
+}
+
+.col-3 a{
+background-color: #0D6EFD;
+}
+.col-3 a:hover{
+background-color: #000000;
+font-weight:bolder;
+}
+.col-4 a{
+background-color: #0D6EFD;
+}
+.col-4 a:hover{
+background-color: #000000;
+font-weight:bolder;
+}
+.col-5 a{
+background-color: #0D6EFD;
+}
+.col-5 a:hover{
+background-color: #000000;
+font-weight:bolder;
+}
+h5{
+    font-size: small;
+}
+.col-6{
+    padding-top: 50px;
+  padding-left: 469px;
+}
+.col-3 a{
+    margin-left: 46px;
+}
+.col-4 a{
+    margin-left: 46px;
+}
+.col-5 a{
+    margin-left: 46px;
+}
